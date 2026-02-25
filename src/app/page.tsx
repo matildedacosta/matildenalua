@@ -3,6 +3,7 @@ import Hero from "@/components/sections/Hero";
 import SobreMatilde from "@/components/sections/SobreMatilde";
 import Destaque from "@/components/sections/Destaque";
 import Agenda from "@/components/sections/Agenda";
+import Discografia from "@/components/sections/Discografia";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
         <SobreMatilde />
         <Destaque />
         <Agenda />
+        <Discografia />
       </main>
     </>
   );
