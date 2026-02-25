@@ -2,6 +2,7 @@ import Menu from "@/components/ui/Menu";
 import Hero from "@/components/sections/Hero";
 import SobreMatilde from "@/components/sections/SobreMatilde";
 import Destaque from "@/components/sections/Destaque";
+import Agenda from "@/components/sections/Agenda";
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
         <Hero />
         <SobreMatilde />
         <Destaque />
+        <Agenda />
       </main>
     </>
   );
