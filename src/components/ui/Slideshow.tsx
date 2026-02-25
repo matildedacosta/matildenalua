@@ -11,6 +11,7 @@ interface SlideImage {
 interface SlideshowProps {
   images: SlideImage[];
   aspectRatio?: string;
+  autoPlay?: boolean;
 }
 
 function getItemsVisible(): number {
@@ -19,7 +20,7 @@ function getItemsVisible(): number {
   return 1;
 }
 
-export default function Slideshow({ images, aspectRatio }: SlideshowProps) {
+export default function Slideshow({ images, aspectRatio, autoPlay = true }: SlideshowProps) {
   const [current, setCurrent] = useState(0);
   const [itemsVisible, setItemsVisible] = useState(1);
 
@@ -36,6 +37,14 @@ export default function Slideshow({ images, aspectRatio }: SlideshowProps) {
 
   const maxIndex = Math.max(0, images.length - itemsVisible);
   const slideWidthPct = 100 / itemsVisible;
+
+  useEffect(() => {
+    if (!autoPlay) return;
+    const id = setInterval(() => {
+      setCurrent((c) => (c >= maxIndex ? 0 : c + 1));
+    }, 3000);
+    return () => clearInterval(id);
+  }, [autoPlay, maxIndex]);
 
   const goTo = useCallback(
     (index: number) => setCurrent(Math.min(Math.max(index, 0), maxIndex)),
