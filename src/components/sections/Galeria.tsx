@@ -12,7 +12,7 @@ const galleryImages = [
 export default function Galeria() {
   return (
     <section id="galeria">
-      <Slideshow images={galleryImages} height={600} />
+      <Slideshow images={galleryImages} aspectRatio="1068/1602" />
     </section>
   );
 }

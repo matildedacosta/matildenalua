@@ -10,7 +10,7 @@ interface SlideImage {
 
 interface SlideshowProps {
   images: SlideImage[];
-  height?: number;
+  aspectRatio?: string;
 }
 
 function getItemsVisible(): number {
@@ -19,7 +19,7 @@ function getItemsVisible(): number {
   return 1;
 }
 
-export default function Slideshow({ images, height = 600 }: SlideshowProps) {
+export default function Slideshow({ images, aspectRatio }: SlideshowProps) {
   const [current, setCurrent] = useState(0);
   const [itemsVisible, setItemsVisible] = useState(1);
 
@@ -43,17 +43,17 @@ export default function Slideshow({ images, height = 600 }: SlideshowProps) {
   );
 
   return (
-    <div className="relative overflow-hidden" style={{ height }}>
+    <div className="relative overflow-hidden">
       {/* Track */}
       <div
-        className="flex h-full transition-transform duration-500 ease-in-out"
+        className="flex transition-transform duration-500 ease-in-out"
         style={{ transform: `translateX(-${current * slideWidthPct}%)` }}
       >
         {images.map((image, index) => (
           <div
             key={index}
-            className="relative shrink-0 h-full"
-            style={{ width: `${slideWidthPct}%` }}
+            className="relative shrink-0"
+            style={{ width: `${slideWidthPct}%`, aspectRatio }}
           >
             <Image
               src={image.src}
