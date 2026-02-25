@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand colors — to be updated once design is confirmed */
+  --color-background: #ffffff;
+  --color-foreground: #171717;
+
+  /* Typography — to be updated with custom fonts from Framer design */
+  --font-sans: ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+}
