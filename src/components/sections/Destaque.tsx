@@ -99,7 +99,7 @@ export default function Destaque() {
             </div>
             <Button
               label="saber mais"
-              href="https://matilde-amar-assim.vercel.app/"
+              href="https://amar-assim.matildenalua.com/"
               variant="outline"
               colorScheme="beige"
               size="sm"
