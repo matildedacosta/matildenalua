@@ -28,6 +28,26 @@ const montserrat = localFont({
 export const metadata: Metadata = {
   title: 'Matilde na lua',
   description: 'Matilde na Lua — cantautora portuguesa',
+  openGraph: {
+    title: 'Matilde na lua',
+    description: 'Matilde na Lua — cantautora portuguesa',
+    url: 'https://matildenalua.com',
+    siteName: 'Matilde na lua',
+    images: [
+      {
+        url: 'https://matildenalua.com/images/matilde-na-lua.JPG',
+        alt: 'Matilde na Lua',
+      },
+    ],
+    locale: 'pt_PT',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Matilde na lua',
+    description: 'Matilde na Lua — cantautora portuguesa',
+    images: ['https://matildenalua.com/images/matilde-na-lua.JPG'],
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
