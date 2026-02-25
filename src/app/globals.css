@@ -1,15 +1,32 @@
 @import "tailwindcss";
 
 @theme {
-  /* Brand colors — to be updated once design is confirmed */
-  --color-background: #ffffff;
-  --color-foreground: #171717;
+  /* Brand colors */
+  --color-dark-brown: #5d3833;
+  --color-beige: #ede2d3;
+  --color-pink: #cd939c;
+  --color-blue: #b7c3c2;
+  --color-black: #332d2c;
+  --color-white: #fdfdfd;
+}
 
-  /* Typography — to be updated with custom fonts from Framer design */
-  --font-sans: ui-sans-serif, system-ui, sans-serif;
+/*
+  Font utility classes.
+  These reference CSS variables injected by next/font/local in layout.tsx.
+  Defined here (not in @theme) to guarantee reliable resolution at runtime.
+*/
+.font-display {
+  font-family: var(--font-tan-meringue), serif;
+}
+.font-heading {
+  font-family: var(--font-canva-sans), sans-serif;
+}
+.font-body {
+  font-family: var(--font-montserrat), sans-serif;
 }
 
 body {
-  background-color: var(--color-background);
-  color: var(--color-foreground);
+  background-color: var(--color-beige);
+  color: var(--color-black);
+  font-family: var(--font-montserrat), sans-serif;
 }

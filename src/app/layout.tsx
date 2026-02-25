@@ -1,19 +1,42 @@
-import type { Metadata } from "next";
-import "./globals.css";
+import type { Metadata } from 'next';
+import localFont from 'next/font/local';
+import './globals.css';
+
+const tanMeringue = localFont({
+  src: [{ path: '../../public/fonts/TAN MERINGUE.otf', weight: '400' }],
+  variable: '--font-tan-meringue',
+});
+
+const canvaSans = localFont({
+  src: [
+    { path: '../../public/fonts/CanvaSans-Regular.otf', weight: '400' },
+    { path: '../../public/fonts/CanvaSans-Medium.otf', weight: '500' },
+    { path: '../../public/fonts/CanvaSans-Bold.otf', weight: '700' },
+  ],
+  variable: '--font-canva-sans',
+});
+
+const montserrat = localFont({
+  src: [
+    { path: '../../public/fonts/Montserrat-Light.otf', weight: '300' },
+    { path: '../../public/fonts/Montserrat-Bold.otf', weight: '700' },
+  ],
+  variable: '--font-montserrat',
+});
 
 export const metadata: Metadata = {
-  title: "Matilde na Lua",
-  description: "Matilde na Lua — cantautora portuguesa",
+  title: 'Matilde na lua',
+  description: 'Matilde na Lua — cantautora portuguesa',
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt">
-      <body>{children}</body>
+      <body
+        className={`${tanMeringue.variable} ${canvaSans.variable} ${montserrat.variable} antialiased`}
+      >
+        {children}
+      </body>
     </html>
   );
 }
