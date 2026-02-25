@@ -9,6 +9,8 @@ export default function Hero() {
         alt="Matilde na Lua"
         fill
         priority
+        sizes="100vw"
+        quality={90}
         className="object-cover object-center"
       />
 

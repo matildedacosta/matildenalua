@@ -49,6 +49,7 @@ export default function Discografia() {
                   src={release.image}
                   alt={`${release.title} — Matilde na lua`}
                   fill
+                  sizes="250px"
                   className="object-cover"
                 />
               </div>

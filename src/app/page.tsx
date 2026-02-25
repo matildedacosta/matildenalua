@@ -4,6 +4,7 @@ import SobreMatilde from "@/components/sections/SobreMatilde";
 import Destaque from "@/components/sections/Destaque";
 import Agenda from "@/components/sections/Agenda";
 import Discografia from "@/components/sections/Discografia";
+import Galeria from "@/components/sections/Galeria";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <Destaque />
         <Agenda />
         <Discografia />
+        <Galeria />
       </main>
     </>
   );
