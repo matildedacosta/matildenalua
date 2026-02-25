@@ -19,6 +19,7 @@ const canvaSans = localFont({
 const montserrat = localFont({
   src: [
     { path: '../../public/fonts/Montserrat-Light.otf', weight: '300' },
+    { path: '../../public/fonts/Montserrat-SemiBold.woff', weight: '600' },
     { path: '../../public/fonts/Montserrat-Bold.otf', weight: '700' },
   ],
   variable: '--font-montserrat',
