@@ -36,6 +36,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: 'https://matildenalua.com/images/matilde-na-lua.JPG',
+        width: 1536,
+        height: 2304,
         alt: 'Matilde na Lua',
       },
     ],
