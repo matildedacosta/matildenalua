@@ -35,9 +35,9 @@ export const metadata: Metadata = {
     siteName: 'Matilde na lua',
     images: [
       {
-        url: 'https://matildenalua.com/images/matilde-na-lua.JPG',
-        width: 1536,
-        height: 2304,
+        url: 'https://matildenalua.com/images/matilde-na-lua-og.jpg',
+        width: 600,
+        height: 900,
         alt: 'Matilde na Lua',
       },
     ],
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Matilde na lua',
     description: 'Matilde na Lua — cantautora portuguesa',
-    images: ['https://matildenalua.com/images/matilde-na-lua.JPG'],
+    images: ['https://matildenalua.com/images/matilde-na-lua-og.jpg'],
   },
 };
 
