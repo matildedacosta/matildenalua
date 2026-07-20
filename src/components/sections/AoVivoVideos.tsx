@@ -15,9 +15,9 @@ export default function AoVivoVideos() {
           Ao vivo...
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-10">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-8">
           {videoIds.map((id) => (
-            <div key={id} className="aspect-video w-full overflow-hidden rounded">
+            <div key={id} className="aspect-[9/16] w-full overflow-hidden rounded">
               <iframe
                 className="h-full w-full"
                 src={`https://www.youtube-nocookie.com/embed/${id}`}
