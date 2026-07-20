@@ -21,9 +21,9 @@ export default function AoVivo() {
         <Hero />
         <SobreMatilde />
         <AoVivoVideos />
-        <Galeria />
         <SpotifyArtist />
         <Contacto />
+        <Galeria />
       </main>
       <Footer />
     </>
