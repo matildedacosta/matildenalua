@@ -2,7 +2,7 @@ import Image from 'next/image';
 
 const releases = [
   {
-    title: '5 kg',
+    title: '5kg',
     year: 2026,
     image: '/images/matilde-na-lua-5kg.jpg',
     spotifyUrl: 'https://open.spotify.com/track/1322ijm24KSwMrsZYpJwXv',
