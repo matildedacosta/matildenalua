@@ -32,13 +32,22 @@ export default function SobreMatilde() {
           </p>
 
           <p>
-            Depois de lançamentos esporádicos,{' '}
-            <span className="font-semibold">
-              Matilde prepara agora um novo ciclo artístico que marca uma nova fase da sua carreira,
-              mais consistente, intencional e alinhada com a identidade que tem vindo a construir
-            </span>
-            .
+            Após vários anos dedicados ao estudo da música e a um trabalho consistente de
+            composição e escrita de canções, a Matilde iniciou este ano uma nova etapa da sua
+            carreira artística. Em janeiro lançou o single{' '}
+            <span className="font-semibold">&ldquo;Amar Assim&rdquo;</span>, seguindo-se, pouco
+            depois, um concerto de apresentação no Centro Cultural de Carnide, em Lisboa, que foi
+            muito bem recebido pelo público.
           </p>
+
+          <p>
+            Em maio lançou o single <span className="font-semibold">&ldquo;5 kg&rdquo;</span>, cuja
+            antestreia aconteceu no programa Posto de Escuta, da Antena 1, com João Pedro Bandeira.
+            O tema foi ainda divulgado na CM Rádio e em várias rádios locais, entre as quais a Gilão
+            FM (Faro), a Torres Novas FM (Entroncamento) e a Rádio Lagoa (Ponta Delgada).
+          </p>
+
+          <p>Prepara-se para mais lançamentos e novidades.</p>
         </div>
       </div>
     </section>
