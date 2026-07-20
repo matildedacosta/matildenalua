@@ -58,7 +58,7 @@ const platformLinks = [
 export default function Destaque() {
   return (
     <section id="destaque" className="bg-dark-brown py-12 md:py-12 px-8 md:px-16 lg:px-24">
-      <div id="destaque-row" className="flex flex-col items-center gap-10 w-full">
+      <div id="destaque-row" className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16 w-full max-w-4xl mx-auto">
         <div id="destaque-album-cover" className="w-[300px] shrink-0">
           <Image
             src="/images/matilde-na-lua-5kg.jpg"
@@ -69,7 +69,7 @@ export default function Destaque() {
           />
         </div>
 
-        <div id="destaque-text-column" className="flex flex-col items-center gap-6 text-center w-full">
+        <div id="destaque-text-column" className="flex flex-col gap-6 text-center md:text-left">
           <h2 className="font-heading text-pink uppercase tracking-[0.3em] font-bold text-2xl md:text-2xl lg:text-3xl">
             JÁ DISPONÍVEL
           </h2>
@@ -81,8 +81,8 @@ export default function Destaque() {
             <p className="text-white">Mais música. Mais concertos. Mais Matilde na lua.</p>
           </div>
 
-          <div id="destaque-icons-and-button" className="flex flex-col items-center gap-8 md:gap-4 w-full">
-            <div id="destaque-platform-icons" className="flex items-center gap-6 justify-center">
+          <div id="destaque-icons-and-button" className="flex flex-col items-center gap-8 md:gap-4 w-full md:flex-row md:items-center md:justify-start">
+            <div id="destaque-platform-icons" className="flex items-center gap-6 justify-center md:justify-start">
               {platformLinks.map((link) => (
                 <a
                   key={link.label}
