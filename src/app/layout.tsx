@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   description: 'Matilde na Lua — cantautora portuguesa',
   openGraph: {
     title: 'Matilde na lua',
-    description: 'Matilde na Lua — cantautora portuguesa',
+    description: 'Matilde na Lua - cantautora portuguesa',
     url: 'https://matildenalua.com',
     siteName: 'Matilde na lua',
     images: [

@@ -1,10 +1,10 @@
 import Image from 'next/image';
-import Button from '@/components/ui/Button';
+// import Button from '@/components/ui/Button'; // hidden for now — used by the "saber mais" button below
 
 const platformLinks = [
   {
     label: 'Spotify',
-    href: 'https://open.spotify.com/track/3aGlVMsu2rFgkoYuYwr8aj?si=b57e7a1d5fc84f4d',
+    href: 'https://open.spotify.com/track/1322ijm24KSwMrsZYpJwXv',
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -20,7 +20,7 @@ const platformLinks = [
   },
   {
     label: 'Apple Music',
-    href: 'https://music.apple.com/pt/song/amar-assim/1856426404',
+    href: 'https://music.apple.com/pt/song/5kg/1894083134',
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -39,7 +39,7 @@ const platformLinks = [
   },
   {
     label: 'YouTube',
-    href: 'https://www.youtube.com/watch?v=W-fMQ1QvgC8',
+    href: 'https://www.youtube.com/watch?v=0EqxS-XHcQE',
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -61,8 +61,8 @@ export default function Destaque() {
       <div id="destaque-row" className="flex flex-col md:flex-row items-center gap-10 md:gap-16 w-full">
         <div id="destaque-album-cover" className="w-[300px] shrink-0">
           <Image
-            src="/images/matilde-na-lua-amar-assim.jpeg"
-            alt="Amar Assim — Matilde na Lua"
+            src="/images/matilde-na-lua-5kg.jpg"
+            alt="5kg — Matilde na Lua"
             width={500}
             height={500}
             className="w-full aspect-square object-cover"
@@ -76,10 +76,9 @@ export default function Destaque() {
 
           <div id="destaque-body-text" className="flex flex-col gap-3 font-body text-base md:text-lg leading-relaxed">
             <p className="font-semibold text-beige">
-              Nova canção, &apos;Amar Assim&apos;, saiu dia 9 de Janeiro de 2026 💌
+              Nova canção, &apos;5kg&apos;, saiu dia 7 de Maio de 2026 🎂
             </p>
-            <p className="text-white">Uma nova fase. Mais música. Mais concertos.</p>
-            <p className="text-white">Mais Matilde na lua.</p>
+            <p className="text-white">Mais música. Mais concertos. Mais Matilde na lua.</p>
           </div>
 
           <div id="destaque-icons-and-button" className="flex flex-col items-center gap-8 md:gap-4 w-full md:flex-row md:items-center md:justify-between">
@@ -97,13 +96,14 @@ export default function Destaque() {
                 </a>
               ))}
             </div>
+            {/* Hidden for now — restore when needed.
             <Button
               label="saber mais"
               href="https://amar-assim.matildenalua.com/"
               variant="outline"
               colorScheme="beige"
               size="sm"
-            />
+            /> */}
           </div>
         </div>
       </div>
