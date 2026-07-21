@@ -8,7 +8,7 @@ export default function SobreMatilde() {
 
         <div className="flex flex-col gap-6 font-body text-black text-justify text-base md:text-lg leading-relaxed">
           <p>
-            Cantora e compositora portuguesa, nascida em Moçambique e criada em Setúbal.{' '}
+            Cantora e compositora portuguesa, nasceu em Moçambique e cresceu em Setúbal.{' '}
             <span className="font-semibold">
               Desde cedo encontrou na música uma forma de expressão
             </span>{' '}
@@ -28,8 +28,8 @@ export default function SobreMatilde() {
           </p>
 
           <p>
-            Após vários anos dedicados ao estudo da música e a um trabalho consistente de
-            composição e escrita de canções,{' '}
+            Após vários anos dedicados ao estudo da música e a um trabalho consistente de composição
+            e escrita de canções,{' '}
             <span className="font-semibold">
               a Matilde iniciou este ano uma nova etapa da sua carreira artística
             </span>
