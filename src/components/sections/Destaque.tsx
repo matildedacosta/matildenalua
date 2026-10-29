@@ -61,8 +61,8 @@ export default function Destaque() {
       <div id="destaque-row" className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16 w-full max-w-4xl mx-auto">
         <div id="destaque-album-cover" className="w-[300px] shrink-0">
           <Image
-            src="/images/matilde-na-lua-5kg.jpg"
-            alt="5kg — Matilde na Lua"
+            src="/images/matilde-na-lua-jogada.jpg"
+            alt="Jogada — Matilde na Lua"
             width={500}
             height={500}
             className="w-full aspect-square object-cover"
@@ -76,9 +76,9 @@ export default function Destaque() {
 
           <div id="destaque-body-text" className="flex flex-col gap-3 font-body text-base md:text-lg leading-relaxed">
             <p className="font-semibold text-beige">
-              Nova canção, &apos;5kg&apos;, saiu dia 7 de Maio de 2026 🎂
+              &ldquo;Jogada&rdquo;, já disponível nas plataformas digitais 🃏
             </p>
-            <p className="text-white">Mais música. Mais concertos. Mais Matilde na lua.</p>
+            <p className="text-white">Encontra a tua carta. Ganha a Jogada.</p>
           </div>
 
           <div id="destaque-icons-and-button" className="flex flex-col items-center gap-8 md:gap-4 w-full md:flex-row md:items-center md:justify-start">
