@@ -59,7 +59,7 @@ function Arrow({
       aria-label={direction === 'left' ? 'Anterior' : 'Seguinte'}
       tabIndex={visible ? 0 : -1}
       className={`absolute top-1/2 -translate-y-[calc(50%+0.875rem)] ${
-        direction === 'left' ? 'left-2' : 'right-2'
+        direction === 'left' ? '-left-5' : '-right-5'
       } z-10 flex items-center justify-center w-10 h-10 rounded-full bg-beige/60 backdrop-blur-sm text-dark-brown shadow-sm cursor-pointer transition-all duration-300 hover:bg-beige/85 ${
         visible ? 'opacity-100' : 'opacity-0 pointer-events-none'
       }`}
