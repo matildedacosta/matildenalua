@@ -39,7 +39,7 @@ const platformLinks = [
   },
   {
     label: 'YouTube',
-    href: 'https://www.youtube.com/watch?v=0EqxS-XHcQE',
+    href: 'https://www.youtube.com/watch?v=YFPrO5yRUdo',
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
