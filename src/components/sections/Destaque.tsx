@@ -4,7 +4,7 @@ import Image from 'next/image';
 const platformLinks = [
   {
     label: 'Spotify',
-    href: 'https://open.spotify.com/track/1322ijm24KSwMrsZYpJwXv',
+    href: 'https://open.spotify.com/album/7aOYTzWBGOKV8VcOJZzVTY',
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"

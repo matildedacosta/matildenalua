@@ -8,8 +8,7 @@ const releases = [
     title: 'Jogada',
     year: 2026,
     image: '/images/matilde-na-lua-jogada.jpg',
-    // TODO: replace with the Jogada track link once it is live
-    spotifyUrl: 'https://open.spotify.com/artist/4z8er57f69lJJYTjl1xJX2',
+    spotifyUrl: 'https://open.spotify.com/album/7aOYTzWBGOKV8VcOJZzVTY',
   },
   {
     title: '5kg',
