@@ -7,6 +7,9 @@ const galleryImages = [
   { src: '/images/matilde-na-lua-behind-the-scenes.png', alt: 'Matilde na lua — bastidores' },
   { src: '/images/matilde-na-lua-bucólico.png', alt: 'Matilde na lua — bucólico' },
   { src: '/images/matilde-na-lua-piano-song.png', alt: 'Matilde na lua — piano' },
+  { src: '/images/matilde-na-lua-dardos.jpg', alt: 'Matilde na lua — dardos' },
+  { src: '/images/matilde-na-lua-scrabble.jpg', alt: 'Matilde na lua — Jogada em Scrabble' },
+  { src: '/images/matilde-na-lua-bilhar.jpg', alt: 'Matilde na lua — bilhar' },
 ];
 
 export default function Galeria() {
