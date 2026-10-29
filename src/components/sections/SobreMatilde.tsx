@@ -23,7 +23,7 @@ export default function SobreMatilde() {
             <span className="font-semibold">traduz emoções para canções</span>, guiada tanto pela
             técnica que foi desenvolvendo ao longo dos últimos anos como pelo seu gut feeling, essa
             certeza íntima de quando uma canção encontrou a sua forma final. As suas referências -
-            Jorge Palma, Lizzy McAlpine, Taylor Swift, Carolina Deslandes ou NF - refletem-se
+            Jorge Palma, Carolina Deslandes, Lizzy McAlpine, Taylor Swift ou NF - refletem-se
             sobretudo na autenticidade e força narrativa que imprime às suas histórias.
           </p>
 
@@ -51,7 +51,19 @@ export default function SobreMatilde() {
           </p>
 
           <p>
-            <span className="font-semibold">Prepara-se para mais lançamentos e novidades.</span>
+            Agora, edita &ldquo;<span className="font-semibold">Jogada</span>&rdquo;, um tema{' '}
+            <span className="font-semibold">composto e produzido pela própria</span> artista. É
+            mais um passo na exploração das várias dimensões da música, sem perder de vista aquilo
+            que a define: traduzir emoções em canções. Com uma{' '}
+            <span className="font-semibold">batida contagiante e melodias que ficam no ouvido</span>
+            , &ldquo;Jogada&rdquo; é daquelas canções difíceis de tirar da cabeça.
+          </p>
+
+          <p>
+            <span className="font-semibold">
+              Matilde na lua promete chegar aos ouvidos dos portugueses, encontrando nas suas
+              canções as traduções para as emoções que sentem.
+            </span>
           </p>
         </div>
       </div>
