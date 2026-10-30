@@ -20,7 +20,7 @@ const platformLinks = [
   },
   {
     label: 'Apple Music',
-    href: 'https://music.apple.com/pt/song/5kg/1894083134',
+    href: 'https://music.apple.com/pt/album/jogada-single/6820840907',
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
