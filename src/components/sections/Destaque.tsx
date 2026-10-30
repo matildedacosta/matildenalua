@@ -4,7 +4,7 @@ import Image from 'next/image';
 const platformLinks = [
   {
     label: 'Spotify',
-    href: 'https://open.spotify.com/track/1322ijm24KSwMrsZYpJwXv',
+    href: 'https://open.spotify.com/album/7aOYTzWBGOKV8VcOJZzVTY',
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -20,7 +20,7 @@ const platformLinks = [
   },
   {
     label: 'Apple Music',
-    href: 'https://music.apple.com/pt/song/5kg/1894083134',
+    href: 'https://music.apple.com/pt/album/jogada-single/6820840907',
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -32,14 +32,14 @@ const platformLinks = [
       >
         <path
           d="M 28 0 L 28 19.431 C 28.008 21.854 26.495 23.991 24.29 24.672 C 22.085 25.352 19.719 24.412 18.488 22.366 C 17.256 20.32 17.456 17.662 18.978 15.846 C 20.5 14.031 22.977 13.496 25.053 14.534 L 25.053 6.218 L 10.316 9.327 L 10.316 22.54 C 10.324 24.963 8.811 27.1 6.606 27.781 C 4.401 28.461 2.035 27.521 0.804 25.475 C -0.428 23.429 -0.228 20.771 1.294 18.955 C 2.816 17.14 5.293 16.605 7.368 17.643 L 7.368 3.109 Z"
-          fill="rgb(237, 226, 211)"
+          fill="currentColor"
         />
       </svg>
     ),
   },
   {
     label: 'YouTube',
-    href: 'https://www.youtube.com/watch?v=0EqxS-XHcQE',
+    href: 'https://www.youtube.com/watch?v=YFPrO5yRUdo',
     icon: (
       <svg
         xmlns="http://www.w3.org/2000/svg"
@@ -61,8 +61,8 @@ export default function Destaque() {
       <div id="destaque-row" className="flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16 w-full max-w-4xl mx-auto">
         <div id="destaque-album-cover" className="w-[300px] shrink-0">
           <Image
-            src="/images/matilde-na-lua-5kg.jpg"
-            alt="5kg — Matilde na Lua"
+            src="/images/matilde-na-lua-jogada.jpg"
+            alt="Jogada — Matilde na Lua"
             width={500}
             height={500}
             className="w-full aspect-square object-cover"
@@ -76,9 +76,9 @@ export default function Destaque() {
 
           <div id="destaque-body-text" className="flex flex-col gap-3 font-body text-base md:text-lg leading-relaxed">
             <p className="font-semibold text-beige">
-              Nova canção, &apos;5kg&apos;, saiu dia 7 de Maio de 2026 🎂
+              &ldquo;Jogada&rdquo;, já disponível nas plataformas digitais 🃏
             </p>
-            <p className="text-white">Mais música. Mais concertos. Mais Matilde na lua.</p>
+            <p className="text-white">Encontra a tua carta. Ganha a Jogada.</p>
           </div>
 
           <div id="destaque-icons-and-button" className="flex flex-col items-center gap-8 md:gap-4 w-full md:flex-row md:items-center md:justify-start">
@@ -90,7 +90,7 @@ export default function Destaque() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={link.label}
-                  className="text-beige cursor-pointer"
+                  className="text-beige cursor-pointer transition-colors duration-300 hover:text-pink"
                 >
                   {link.icon}
                 </a>
