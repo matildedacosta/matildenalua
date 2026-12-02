@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Matilde na lua — Singer-Songwriter Landing Page
 
-## Getting Started
+Landing page for **Matilde na lua**, my own music project as a singer-songwriter. Being both the artist and the developer meant shaping every detail around how the music should feel: clean, warm and a little classic.
 
-First, run the development server:
+I designed and built it end to end, from visual direction to code and deployment.
+
+**Live site:** [matildenalua.com](https://matildenalua.com)
+
+<img width="1511" height="762" alt="Captura de ecrã 2026-11-15, às 18 04 53" src="https://github.com/user-attachments/assets/119a4033-9afd-44dc-9616-0e6822c3fcdf" />
+
+---
+
+## Highlights
+
+- **Full-screen portrait hero** with a custom wordmark that sets the mood on arrival
+- **Latest release section** with direct links to Spotify, Apple Music and YouTube
+- **Photo slideshow** for press and promotional images
+- **Concert agenda** with dates, venues and ticket links
+- **Fully responsive**, designed for listeners arriving from Instagram and TikTok on mobile
+- Optimised fonts with `next/font`
+
+## Tech stack
+
+| Area | Tools |
+|---|---|
+| Framework | Next.js (App Router), React |
+| Language | TypeScript |
+| Styling | Tailwind CSS |
+| Hosting | Vercel |
+
+## Running locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## License
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+© 2026 Matilde da Costa. All rights reserved.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This repository is shared publicly for portfolio purposes only. The code, design, music, photos and other content may not be copied, reused or distributed without permission.
