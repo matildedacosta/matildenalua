@@ -280,7 +280,7 @@ export default function Discografia() {
       className="overflow-hidden bg-dark-brown py-16 md:py-24 [--cover:264px] [--near:228px] [--far:380px] md:[--cover:340px] md:[--near:300px] md:[--far:470px] lg:[--cover:400px] lg:[--near:390px] lg:[--far:655px]"
     >
       <div className="flex flex-col gap-10 md:gap-14">
-        <h2 className="px-8 font-heading text-pink uppercase tracking-[0.3em] font-bold text-2xl text-center md:px-16 md:text-3xl md:text-left lg:px-24">
+        <h2 className="rv px-8 font-heading text-pink uppercase tracking-[0.3em] font-bold text-2xl text-center md:px-16 md:text-3xl md:text-left lg:px-24">
           Discografia
         </h2>
 
@@ -293,7 +293,7 @@ export default function Discografia() {
               onPointerUp={endDrag}
               onPointerCancel={cancelDrag}
               onPointerLeave={cancelDrag}
-              className="relative h-(--cover) touch-pan-y select-none"
+              className="rv [--d:0.15s] relative h-(--cover) touch-pan-y select-none"
             >
               {releases.map((release, index) => {
                 // Shortest way round the loop: negative is to the left, positive to the right
@@ -376,7 +376,7 @@ export default function Discografia() {
             </div>
 
             {/* The captions share one grid cell, so the height never changes */}
-            <div className="grid items-center justify-items-center">
+            <div className="rv [--d:0.35s] grid items-center justify-items-center">
               {releases.map((release, index) => {
                 const name = `${release.title} (${release.year})`;
                 const isCurrent = index === current;
@@ -412,7 +412,7 @@ export default function Discografia() {
             </div>
           </div>
 
-          <p className="font-body font-light text-beige text-center text-sm leading-normal">
+          <p className="rv [--d:0.5s] font-body font-light text-beige text-center text-sm leading-normal">
             Vira a capa para saber mais
           </p>
         </div>

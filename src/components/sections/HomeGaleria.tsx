@@ -20,6 +20,9 @@ const photos = [
   { src: '/images/matilde-na-lua-bilhar.jpg', alt: 'Matilde na lua — bilhar', credit: BEATRIZ },
 ];
 
+// Entrance of the photos that are visible at first: one on mobile, two on tablet, three on desktop
+const reveals = ['rv', 'md:rv [--d:0.15s]', 'lg:rv [--d:0.3s]'];
+
 /** Horizontal movement, in pixels, that counts as a swipe */
 const SWIPE_DISTANCE = 40;
 /** On touch screens, how much of each side moves the gallery */
@@ -39,6 +42,10 @@ export default function HomeGaleria() {
   // Photo whose credit was opened with a tap
   const [tapped, setTapped] = useState<number | null>(null);
 
+  // The autoplay waits for the gallery to be seen, so the entrance always shows the first photos
+  const sectionRef = useRef<HTMLElement>(null);
+  const [seen, setSeen] = useState(false);
+
   const dragStartX = useRef<number | null>(null);
   const swiped = useRef(false);
   const pointerType = useRef('');
@@ -49,13 +56,26 @@ export default function HomeGaleria() {
   };
 
   useEffect(() => {
-    if (reducedMotion) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        observer.disconnect();
+        setSeen(true);
+      },
+      { threshold: 0.1 }
+    );
+    if (sectionRef.current) observer.observe(sectionRef.current);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!seen || reducedMotion) return;
     const timer = setTimeout(() => {
       setPosition({ slide: (slide + 1) % slideCount });
       setTapped(null);
     }, AUTOPLAY_DELAY);
     return () => clearTimeout(timer);
-  }, [position, slide, slideCount, reducedMotion]);
+  }, [position, slide, slideCount, seen, reducedMotion]);
 
   const startDrag = (event: PointerEvent) => {
     pointerType.current = event.pointerType;
@@ -95,6 +115,7 @@ export default function HomeGaleria() {
   return (
     <section
       id="galeria"
+      ref={sectionRef}
       className="relative overflow-hidden [--visible:1] md:[--visible:2] lg:[--visible:3]"
     >
       <div
@@ -110,7 +131,7 @@ export default function HomeGaleria() {
           <figure
             key={photo.src}
             data-photo={index}
-            className="group relative aspect-[1068/1602] w-[calc(100%/var(--visible))] shrink-0"
+            className={`group relative aspect-[1068/1602] w-[calc(100%/var(--visible))] shrink-0 ${reveals[index] ?? ''}`}
           >
             <Image
               src={photo.src}

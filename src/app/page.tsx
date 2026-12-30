@@ -1,4 +1,5 @@
 import Menu from "@/components/ui/Menu";
+import RevealOnScroll from "@/components/ui/RevealOnScroll";
 import HomeHero from "@/components/sections/HomeHero";
 import SobreMatilde from "@/components/sections/SobreMatilde";
 import Destaque from "@/components/sections/Destaque";
@@ -13,13 +14,14 @@ export default function Home() {
       <Menu />
       <main>
         <HomeHero />
-        <SobreMatilde />
+        <SobreMatilde isHome />
         <Destaque />
         <Agenda />
         <Discografia />
         <HomeGaleria />
       </main>
-      <Footer showEmail />
+      <Footer isHome />
+      <RevealOnScroll />
     </>
   );
 }

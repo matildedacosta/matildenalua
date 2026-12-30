@@ -57,7 +57,7 @@ function VerticalTitle({ className }: { className: string }) {
 
 export default function Destaque() {
   const sectionRef = useRef<HTMLElement>(null);
-  const dealCards = usePlayOnView(sectionRef, 0.35);
+  const dealCards = usePlayOnView(sectionRef, '[class*="jg-"]', 0.35);
 
   return (
     <section

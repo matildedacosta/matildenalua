@@ -1,40 +1,34 @@
-import { useCallback, useEffect, useRef, type RefObject } from 'react';
+import { useCallback, useEffect, type RefObject } from 'react';
+import { isOnScreen, restartAnimations } from '@/lib/animations';
 
 /**
- * Holds the CSS animations inside an element on their first frame and plays them once,
- * when enough of the element is visible. Without JavaScript they simply play on load, and
+ * Holds the CSS animations of the matching elements inside `ref` on their first frame and plays
+ * them once, when enough of `ref` is visible. Without JavaScript they simply play on load, and
  * with reduced motion there are none, so the content is never left hidden.
  * Returns a function that plays them again.
  */
-export function usePlayOnView(ref: RefObject<Element | null>, threshold: number) {
-  // Kept here because getAnimations() no longer lists an animation once it has finished
-  const animations = useRef<Animation[]>([]);
-
-  const play = useCallback(() => {
-    animations.current.forEach((animation) => {
-      animation.currentTime = 0;
-      animation.play();
-    });
-  }, []);
+export function usePlayOnView(
+  ref: RefObject<HTMLElement | null>,
+  selector: string,
+  threshold: number
+) {
+  const play = useCallback(
+    () => restartAnimations([...(ref.current?.querySelectorAll<HTMLElement>(selector) ?? [])]),
+    [ref, selector]
+  );
 
   useEffect(() => {
     const el = ref.current;
-    if (!el?.getAnimations || !('IntersectionObserver' in window)) return;
+    if (!el || isOnScreen(el)) return;
 
-    animations.current = el
-      .getAnimations({ subtree: true })
-      .filter((animation) => animation instanceof CSSAnimation);
-    if (!animations.current.length) return;
+    const animations = play();
+    animations.forEach((animation) => animation.pause());
 
-    animations.current.forEach((animation) => {
-      animation.pause();
-      animation.currentTime = 0;
-    });
     const observer = new IntersectionObserver(
       (entries) => {
         if (!entries.some((entry) => entry.isIntersecting)) return;
         observer.disconnect();
-        play();
+        animations.forEach((animation) => animation.play());
       },
       { threshold }
     );
