@@ -1,13 +1,21 @@
-export default function SobreMatilde() {
+import type { CSSProperties } from 'react';
+
+// The entrance animation is only for the home page; /ao-vivo uses this section without it.
+export default function SobreMatilde({ isHome = false }: { isHome?: boolean }) {
+  const reveal = (delay: number) =>
+    isHome ? { className: 'rv', style: { '--d': `${delay}s` } as CSSProperties } : {};
+
   return (
     <section id="sobre" className="bg-beige py-16 md:py-24 px-8 md:px-16 lg:px-24">
       <div className="flex flex-col gap-8 md:gap-10">
-        <h2 className="font-heading text-dark-brown uppercase tracking-[0.3em] font-semibold text-2xl md:text-3xl text-center md:text-left">
+        <h2
+          className={`font-heading text-dark-brown uppercase tracking-[0.3em] font-semibold text-2xl md:text-3xl text-center md:text-left${isHome ? ' rv' : ''}`}
+        >
           NA LUA...
         </h2>
 
         <div className="flex flex-col gap-6 font-body text-black text-justify text-base md:text-lg leading-relaxed">
-          <p>
+          <p {...reveal(0.1)}>
             Cantora e compositora portuguesa, nasceu em Moçambique e cresceu em Setúbal.{' '}
             <span className="font-semibold">
               Desde cedo encontrou na música uma forma de expressão
@@ -17,7 +25,7 @@ export default function SobreMatilde() {
             para Londres.
           </p>
 
-          <p>
+          <p {...reveal(0.18)}>
             Já de volta a Portugal, hoje o seu trabalho vive no território do pop emocional, onde a
             letra assume sempre o protagonismo. Para Matilde, escrever é um ato visceral:{' '}
             <span className="font-semibold">traduz emoções para canções</span>, guiada tanto pela
@@ -27,7 +35,7 @@ export default function SobreMatilde() {
             sobretudo na autenticidade e força narrativa que imprime às suas histórias.
           </p>
 
-          <p>
+          <p {...reveal(0.26)}>
             Após vários anos dedicados ao estudo da música e a um trabalho consistente de composição
             e escrita de canções,{' '}
             <span className="font-semibold">
@@ -41,7 +49,7 @@ export default function SobreMatilde() {
             público.
           </p>
 
-          <p>
+          <p {...reveal(0.34)}>
             <span className="font-semibold">
               Em maio lançou o single &ldquo;5 kg&rdquo;, cuja antestreia aconteceu no programa
               Posto de Escuta, da Antena 1, com João Pedro Bandeira.
@@ -50,7 +58,7 @@ export default function SobreMatilde() {
             FM (Faro), a Torres Novas FM (Entroncamento) e a Rádio Lagoa (Ponta Delgada).
           </p>
 
-          <p>
+          <p {...reveal(0.42)}>
             Agora, edita &ldquo;<span className="font-semibold">Jogada</span>&rdquo;, um tema{' '}
             <span className="font-semibold">composto e produzido pela própria</span> artista. É
             mais um passo na exploração das várias dimensões da música, sem perder de vista aquilo
@@ -59,7 +67,7 @@ export default function SobreMatilde() {
             , &ldquo;Jogada&rdquo; é daquelas canções difíceis de tirar da cabeça.
           </p>
 
-          <p>
+          <p {...reveal(0.5)}>
             <span className="font-semibold">
               Matilde na lua promete chegar aos ouvidos dos portugueses, encontrando nas suas
               canções as traduções para as emoções que sentem.

@@ -1,10 +1,11 @@
 import Menu from "@/components/ui/Menu";
-import Hero from "@/components/sections/Hero";
+import RevealOnScroll from "@/components/ui/RevealOnScroll";
+import HomeHero from "@/components/sections/HomeHero";
 import SobreMatilde from "@/components/sections/SobreMatilde";
 import Destaque from "@/components/sections/Destaque";
 import Agenda from "@/components/sections/Agenda";
 import Discografia from "@/components/sections/Discografia";
-import Galeria from "@/components/sections/Galeria";
+import HomeGaleria from "@/components/sections/HomeGaleria";
 import Footer from "@/components/sections/Footer";
 
 export default function Home() {
@@ -12,14 +13,15 @@ export default function Home() {
     <>
       <Menu />
       <main>
-        <Hero />
-        <SobreMatilde />
+        <HomeHero />
+        <SobreMatilde isHome />
         <Destaque />
         <Agenda />
         <Discografia />
-        <Galeria />
+        <HomeGaleria />
       </main>
-      <Footer />
+      <Footer isHome />
+      <RevealOnScroll />
     </>
   );
 }

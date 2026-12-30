@@ -1,3 +1,5 @@
+const EMAIL = 'matilde.artistmanagement@gmail.com';
+
 const socialLinks = [
   {
     label: 'Instagram',
@@ -46,13 +48,14 @@ const socialLinks = [
   },
 ];
 
-export default function Footer() {
+// The home page also shows the email and fades in; /ao-vivo has its own contact section.
+export default function Footer({ isHome = false }: { isHome?: boolean }) {
   return (
     <footer id="footer" className="bg-beige py-8 md:py-10 px-8 md:px-16 lg:px-24">
       <div className="flex flex-col items-center gap-6 md:flex-row md:justify-between md:items-center">
 
         {/* Logo */}
-        <div className="flex flex-col gap-1 items-center md:items-start">
+        <div className={`flex flex-col gap-1 items-center md:items-start${isHome ? ' rv' : ''}`}>
           <span className="font-display text-pink leading-none text-4xl md:text-5xl">
             Matilde
           </span>
@@ -62,7 +65,9 @@ export default function Footer() {
         </div>
 
         {/* Social icons + copyright */}
-        <div className="flex flex-col items-center md:items-end gap-3">
+        <div
+          className={`flex flex-col items-center md:items-end gap-3${isHome ? ' rv [--d:0.15s]' : ''}`}
+        >
           <div className="flex gap-4 items-center text-pink">
             {socialLinks.map((link) => (
               <a
@@ -77,6 +82,14 @@ export default function Footer() {
               </a>
             ))}
           </div>
+          {isHome && (
+            <a
+              href={`mailto:${EMAIL}`}
+              className="font-body text-dark-brown font-semibold lg:font-light text-sm md:text-base hover:text-pink transition-colors duration-200"
+            >
+              {EMAIL}
+            </a>
+          )}
           <p className="font-body text-dark-brown text-xs md:text-sm">
             Copyright © 2026 Matilde na lua
           </p>
