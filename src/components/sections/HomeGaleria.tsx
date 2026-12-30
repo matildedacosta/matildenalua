@@ -8,14 +8,16 @@ const JOAO = 'João Coelhas';
 const BEATRIZ = 'Stories by Beatriz';
 
 const photos = [
-  { src: '/images/matilde-na-lua-concert-lights.png', alt: 'Concerto — luzes na plateia', credit: JOAO },
-  { src: '/images/matilde-na-lua-acoustic.png', alt: 'Matilde na lua — acústico', credit: JOAO },
-  { src: '/images/matilde-na-lua-dardos.jpg', alt: 'Matilde na lua — dardos', credit: BEATRIZ },
+  { src: '/images/matilde-na-lua-rocha.jpg', alt: 'Matilde na lua — sentada numa rocha, a escrever', credit: JOAO },
+  { src: '/images/matilde-na-lua-ao-vivo-guitarra.jpg', alt: 'Matilde na lua — ao vivo, a cantar e a tocar guitarra', credit: JOAO },
   { src: '/images/matilde-na-lua-copo-de-vinho.png', alt: 'Matilde na lua', credit: BEATRIZ },
+  { src: '/images/matilde-na-lua-acoustic.png', alt: 'Matilde na lua — acústico', credit: JOAO },
   { src: '/images/matilde-na-lua-a-caminhar.jpg', alt: 'Matilde na lua — a caminhar', credit: BEATRIZ },
-  { src: '/images/matilde-na-lua-behind-the-scenes.png', alt: 'Matilde na lua — bastidores', credit: BEATRIZ },
+  { src: '/images/matilde-na-lua-eucaliptos.jpg', alt: 'Matilde na lua — a tocar guitarra entre eucaliptos', credit: JOAO },
+  { src: '/images/matilde-na-lua-ao-vivo-publico.jpg', alt: 'Matilde na lua — ao vivo, a acenar ao público', credit: JOAO },
   { src: '/images/matilde-na-lua-scrabble.jpg', alt: 'Matilde na lua — Jogada em Scrabble', credit: BEATRIZ },
-  { src: '/images/matilde-na-lua-bucólico.png', alt: 'Matilde na lua — bucólico', credit: BEATRIZ },
+  { src: '/images/matilde-na-lua-concert-lights.png', alt: 'Concerto — luzes na plateia', credit: JOAO },
+  { src: '/images/matilde-na-lua-behind-the-scenes.png', alt: 'Matilde na lua — bastidores', credit: BEATRIZ },
   { src: '/images/matilde-na-lua-piano-song.png', alt: 'Matilde na lua — piano', credit: JOAO },
   { src: '/images/matilde-na-lua-bilhar.jpg', alt: 'Matilde na lua — bilhar', credit: BEATRIZ },
 ];
