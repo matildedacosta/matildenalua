@@ -1,5 +1,5 @@
 import Menu from "@/components/ui/Menu";
-import Hero from "@/components/sections/Hero";
+import HomeHero from "@/components/sections/HomeHero";
 import SobreMatilde from "@/components/sections/SobreMatilde";
 import Destaque from "@/components/sections/Destaque";
 import Agenda from "@/components/sections/Agenda";
@@ -12,14 +12,14 @@ export default function Home() {
     <>
       <Menu />
       <main>
-        <Hero />
+        <HomeHero />
         <SobreMatilde />
         <Destaque />
         <Agenda />
         <Discografia />
         <Galeria />
       </main>
-      <Footer />
+      <Footer showEmail />
     </>
   );
 }

@@ -1,3 +1,5 @@
+const EMAIL = 'matilde.artistmanagement@gmail.com';
+
 const socialLinks = [
   {
     label: 'Instagram',
@@ -46,7 +48,8 @@ const socialLinks = [
   },
 ];
 
-export default function Footer() {
+// The email line is only shown on the home page; /ao-vivo has its own contact section.
+export default function Footer({ showEmail = false }: { showEmail?: boolean }) {
   return (
     <footer id="footer" className="bg-beige py-8 md:py-10 px-8 md:px-16 lg:px-24">
       <div className="flex flex-col items-center gap-6 md:flex-row md:justify-between md:items-center">
@@ -77,6 +80,14 @@ export default function Footer() {
               </a>
             ))}
           </div>
+          {showEmail && (
+            <a
+              href={`mailto:${EMAIL}`}
+              className="font-body text-dark-brown font-semibold lg:font-light text-sm md:text-base hover:text-pink transition-colors duration-200"
+            >
+              {EMAIL}
+            </a>
+          )}
           <p className="font-body text-dark-brown text-xs md:text-sm">
             Copyright © 2026 Matilde na lua
           </p>
