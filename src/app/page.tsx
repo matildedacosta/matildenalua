@@ -4,7 +4,7 @@ import SobreMatilde from "@/components/sections/SobreMatilde";
 import Destaque from "@/components/sections/Destaque";
 import Agenda from "@/components/sections/Agenda";
 import Discografia from "@/components/sections/Discografia";
-import Galeria from "@/components/sections/Galeria";
+import HomeGaleria from "@/components/sections/HomeGaleria";
 import Footer from "@/components/sections/Footer";
 
 export default function Home() {
@@ -17,7 +17,7 @@ export default function Home() {
         <Destaque />
         <Agenda />
         <Discografia />
-        <Galeria />
+        <HomeGaleria />
       </main>
       <Footer showEmail />
     </>

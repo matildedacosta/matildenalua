@@ -31,11 +31,10 @@ export default function Slideshow({ images, aspectRatio, autoPlay = true }: Slid
     return () => window.removeEventListener('resize', update);
   }, []);
 
-  useEffect(() => {
-    setCurrent((c) => Math.min(c, Math.max(0, images.length - itemsVisible)));
-  }, [itemsVisible, images.length]);
-
   const maxIndex = Math.max(0, images.length - itemsVisible);
+  // Fewer positions are left when more photos fit on the screen
+  if (current > maxIndex) setCurrent(maxIndex);
+
   const slideWidthPct = 100 / itemsVisible;
 
   useEffect(() => {
