@@ -15,7 +15,8 @@ const links = [
 const iconColors: Record<string, string> = {
   hero: "text-beige lg:text-dark-brown",
   discografia: "text-beige",
-  galeria: "text-beige",
+  // Some photos are bright, so the icon gets a soft shadow
+  galeria: "text-beige drop-shadow-[0_0_4px_rgb(51_45_44/0.8)]",
 };
 
 // Distance from the top of the screen to the middle of the icon
