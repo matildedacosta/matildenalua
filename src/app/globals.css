@@ -30,3 +30,120 @@ body {
   color: var(--color-black);
   font-family: var(--font-montserrat), sans-serif;
 }
+
+/* Beige film grain, drawn with SVG noise so there is no image to download. Tiles seamlessly. */
+.grain-beige {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='256' height='256'%3E%3Cfilter id='g' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='3' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.929 0 0 0 0 0.886 0 0 0 0 0.827 3.2 0 0 0 -1.55'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E");
+  background-size: 256px 256px;
+}
+
+/*
+  Destaque: the cards are dealt and the middle one turns over.
+  Every animation ends on the element's own styles, so the finished state is the default.
+  --d is the delay of an element; the --card-* and --deal values are set in Destaque.tsx.
+*/
+@media (prefers-reduced-motion: no-preference) {
+  .jg-rise {
+    animation: jg-rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d, 0s) backwards;
+  }
+  .jg-fade {
+    animation: jg-fade 1.6s ease-in-out var(--d, 0s) backwards;
+  }
+  .jg-left {
+    animation: jg-left 1.9s var(--deal) backwards;
+  }
+  .jg-right {
+    animation: jg-right 1.9s var(--deal) backwards;
+  }
+  .jg-drop {
+    animation: jg-drop 1.9s var(--deal) backwards;
+  }
+  .jg-flip {
+    animation: jg-flip 1s calc(var(--deal) + 1.2s) cubic-bezier(0.45, 0.05, 0.2, 1) backwards;
+  }
+}
+
+@keyframes jg-rise {
+  from {
+    opacity: 0;
+    translate: 0 36px;
+  }
+}
+@keyframes jg-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes jg-left {
+  0% {
+    translate: var(--card-x) 160%;
+    rotate: 58deg;
+    animation-timing-function: cubic-bezier(0.16, 0.84, 0.3, 1);
+  }
+  38% {
+    translate: var(--card-x) var(--card-lift);
+    rotate: 11deg;
+  }
+  45% {
+    translate: var(--card-x) var(--card-lift);
+    rotate: 11deg;
+    animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1);
+  }
+  78% {
+    translate: calc(var(--card-over) * -1) 0;
+    rotate: -4deg;
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    translate: 0 0;
+    rotate: 0deg;
+  }
+}
+@keyframes jg-right {
+  0% {
+    translate: calc(var(--card-x) * -1) 160%;
+    rotate: 32deg;
+    animation-timing-function: cubic-bezier(0.16, 0.84, 0.3, 1);
+  }
+  38% {
+    translate: calc(var(--card-x) * -1) var(--card-lift);
+    rotate: -15deg;
+  }
+  45% {
+    translate: calc(var(--card-x) * -1) var(--card-lift);
+    rotate: -15deg;
+    animation-timing-function: cubic-bezier(0.3, 0, 0.2, 1);
+  }
+  78% {
+    translate: var(--card-over) 0;
+    rotate: 4deg;
+    animation-timing-function: ease-in-out;
+  }
+  100% {
+    translate: 0 0;
+    rotate: 0deg;
+  }
+}
+@keyframes jg-drop {
+  0% {
+    translate: 0 170%;
+    rotate: 46deg;
+    animation-timing-function: cubic-bezier(0.16, 0.84, 0.3, 1);
+  }
+  38%,
+  100% {
+    translate: 0 0;
+    rotate: 0deg;
+  }
+}
+@keyframes jg-flip {
+  0% {
+    transform: rotateY(-180deg) scale(1);
+  }
+  50% {
+    transform: rotateY(-90deg) scale(1.12);
+  }
+  100% {
+    transform: rotateY(0deg) scale(1);
+  }
+}
